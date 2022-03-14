@@ -191,7 +191,8 @@ Remove uma simulação previamente cadastrada pelo seu ID.
  ┃ ┃ ┣ 📂resources
  ┃ ┃ ┃ ┗ 📜allure.properties
  ┃ ┃ ┃ ┗ 📜categories.json
- ┣ 📜README.md
+ ┣ 📜.gitignore
  ┣ 📜pom.xml
+ ┣ 📜README.md
 ```
 
